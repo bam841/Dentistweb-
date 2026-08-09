@@ -1,9 +1,9 @@
 -- Insert default admin account
--- Email: admin@glendas.events
--- Password: GlendaRoyale2026!
+-- Email: admin@gmail.com
+-- Password: user 123
 INSERT INTO public.admins (admin_name, admin_email, password_hash)
 VALUES (
-  'Kyle Adrianna Sayas',
-  'admin@glendas.events',
-  'e9f4c1a400805c2fd59a122cef438b8d:f62e2683002c2f2ca1522877e1434d1dad8c0315598d33291cfd1e17062baa0dda7508c3f95bbc316524c0e33a2dda233f25a3b7f4eca1e7bdbfdf211df8c6cb'
+  'Admin',
+  'admin@gmail.com',
+  '0515c9e08aadf1f030b22423fc9f31b3:99b0d15f472042be24cfa69bbbfadce9957f1c9f8f55b25be4aff8fe4213aa5ac0ad7baedd6b4ffb3938d30e2725b52b6b97e8ee4ce2dadd8fb9fb5d9d130d33'
 ) ON CONFLICT (admin_email) DO NOTHING;
