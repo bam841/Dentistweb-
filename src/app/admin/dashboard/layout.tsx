@@ -6,7 +6,7 @@ import { Sparkles, Calendar, BookOpen, LogOut, LayoutDashboard } from "lucide-re
 import AdminLogoutButton from "@/components/AdminLogoutButton";
 
 export const metadata = {
-  title: "Admin Dashboard | Glenda Royale Events",
+  title: "Admin Dashboard | SmileBright Dental",
 };
 
 export default async function AdminDashboardLayout({
@@ -31,10 +31,10 @@ export default async function AdminDashboardLayout({
           <div>
             {/* Branding */}
             <div className="p-6 border-b border-zinc-200 flex items-center gap-2">
-              <Sparkles className="w-5 h-5 text-amber-500" />
+              <Sparkles className="w-5 h-5 text-cyan-500" />
               <div className="text-left">
-                <div className="font-serif font-bold text-sm tracking-wider uppercase text-zinc-950">
-                  Glenda Royale
+                <div className="font-bold text-sm tracking-wider uppercase text-zinc-950">
+                  SmileBright
                 </div>
                 <span className="text-[9px] text-zinc-500 font-bold uppercase tracking-wider block">
                   Admin System
